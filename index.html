@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Cyber Space</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  ✿ Welcome to My Cyber Space ✿
+  <div class="sub">
+    ~ under construction ~<br>
+    🎵 Now playing: the stranglers - golden brown
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <button class="nav-btn active" onclick="showPage('home', this)">Home</button>
+  <button class="nav-btn" onclick="showPage('gallery', this)">Gallery</button>
+  <button class="nav-btn" onclick="showPage('todo', this)">Todo</button>
+  <button class="nav-btn" onclick="showPage('contact', this)">Contact</button>
+</div>
+
+<!-- MAIN -->
+<div class="container">
+
+  <!-- HOME -->
+  <div id="home" class="page active">
+    <div class="left">
+      <div class="card main">
+        ⭐ Welcome to My Homepage! ⭐
+
+        <div class="inner">
+          Hello! a very warm welcome to my silly little space &lt;3
+
+          <div class="updates">
+            ✨ Site Updates ✨
+            <ul>
+              <li>Added Gallery feature</li>
+              <li>Created To-do list</li>
+              <li>Contact form with validation</li>
+              <li>Improved UI design</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="card peach">
+        ★ About This Site ★
+        <div class="mini">
+          Hi! I'm learning web design and this is my humble abode 💗
+        </div>
+      </div>
+
+      <div class="card green">
+        💚 wandering <br>
+        <small>Last updated: Just now</small>
+      </div>
+
+      <div class="card blue">
+        🔗 Cool Links <br>
+        → Favorite Web Graphics
+      </div>
+    </div>
+  </div>
+
+  <!-- TODO -->
+  <div id="todo" class="page">
+    <div class="left">
+      <div class="card main">
+        📝 My To-Do List
+
+        <div class="inner">
+          <input id="taskInput" placeholder="What do you need to do?">
+          <button onclick="addTask()">Add</button>
+          <ul id="taskList"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GALLERY -->
+  <div id="gallery" class="page">
+    <div class="left">
+      <div class="card main">
+        🖼️ My Image Gallery
+
+        <div class="inner">
+          <input id="imgInput" placeholder="Enter image URL">
+          <button onclick="addImage()">Add</button>
+          <div id="galleryBox"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <div id="contact" class="page">
+    <div class="left">
+      <div class="card main">
+        💌 Contact Me
+
+        <div class="inner">
+          <input id="name" placeholder="Your name">
+          <input id="email" placeholder="Your email">
+          <textarea id="message" placeholder="Write your message"></textarea>
+          <button onclick="submitForm()">Send Message</button>
+          <p id="formMsg"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
